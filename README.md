@@ -88,7 +88,7 @@ See the full paper (`paper.pdf` or `paper.md`) for detailed tables and discussio
 ```bash
 # Clone the repo
 git clone URL
-cd sparse-text-classification-comparison
+cd NLP-Text-Representation-Experiment
 
 # Create environment
 python -m venv venv
