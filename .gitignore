@@ -1,0 +1,27 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Office and exported binaries
+*.xlsx
+*.xls
+*.xlsm
+*.xps
+
+# Temporary files
+~$*
+~*.tmp
+*.tmp
+
+# VS Code
+.vscode/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache (if any)
+__pycache__/
+*.pyc
+
+# Ignore log files
+*.log
